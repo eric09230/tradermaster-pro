@@ -129,6 +129,133 @@ export interface UserSettings {
   marketType: MarketType; // Selected market type
 }
 
+// ========================================
+// Achievement System Types
+// ========================================
+
+export enum AchievementCategory {
+  BASIC = 'BASIC',
+  ADVANCED = 'ADVANCED',
+  EXPERT = 'EXPERT',
+  MASTER = 'MASTER'
+}
+
+export enum AchievementCondition {
+  // Trade Count
+  TOTAL_TRADES = 'TOTAL_TRADES',
+  WINNING_TRADES = 'WINNING_TRADES',
+  LOSING_TRADES = 'LOSING_TRADES',
+
+  // Streak
+  WIN_STREAK = 'WIN_STREAK',
+  LOSE_STREAK = 'LOSE_STREAK',
+
+  // Profit Related
+  TOTAL_PROFIT = 'TOTAL_PROFIT',
+  SINGLE_TRADE_PROFIT = 'SINGLE_TRADE_PROFIT',
+  PROFIT_PERCENT = 'PROFIT_PERCENT',
+
+  // Win Rate
+  WIN_RATE = 'WIN_RATE',
+
+  // Session Related
+  GAMES_PLAYED = 'GAMES_PLAYED',
+  BEAT_MARKET = 'BEAT_MARKET',
+
+  // Position Types
+  LONG_TRADES = 'LONG_TRADES',
+  SHORT_TRADES = 'SHORT_TRADES',
+
+  // Special
+  MAX_DRAWDOWN_SURVIVED = 'MAX_DRAWDOWN_SURVIVED',
+  PROFIT_FACTOR = 'PROFIT_FACTOR',
+  NO_LOSS_GAME = 'NO_LOSS_GAME'
+}
+
+export interface Achievement {
+  id: string;
+  name: string;
+  description: string;
+  category: AchievementCategory;
+  icon: string;
+  condition: AchievementCondition;
+  threshold: number;
+  secret?: boolean;
+}
+
+export interface AchievementProgress {
+  unlockedAt: number | null;
+  progress: number;
+}
+
+export interface AchievementState {
+  achievements: Record<string, AchievementProgress>;
+  newlyUnlocked: string[];
+}
+
+// ========================================
+// Statistics Types
+// ========================================
+
+export interface DetailedStats {
+  // Basic Counts
+  totalTrades: number;
+  totalClosedTrades: number;
+  winningTrades: number;
+  losingTrades: number;
+  breakEvenTrades: number;
+
+  // Session Counts
+  gamesPlayed: number;
+  gamesWon: number;
+  gamesBeatMarket: number;
+
+  // Win/Loss Metrics
+  winRate: number;
+  currentWinStreak: number;
+  currentLoseStreak: number;
+  maxWinStreak: number;
+  maxLoseStreak: number;
+
+  // Profit Metrics
+  totalRealizedPnL: number;
+  grossProfit: number;
+  grossLoss: number;
+  averageWin: number;
+  averageLoss: number;
+  largestWin: number;
+  largestLoss: number;
+  profitFactor: number;
+
+  // Risk Metrics
+  maxDrawdown: number;
+  maxDrawdownAmount: number;
+
+  // Position Type Stats
+  longTrades: number;
+  shortTrades: number;
+  longWinningTrades: number;
+  shortWinningTrades: number;
+  longPnL: number;
+  shortPnL: number;
+
+  // Averages
+  avgHoldingPeriod: number;
+  avgTradeSize: number;
+
+  // Time-based
+  lastTradeTime: string;
+  lastGameTime: string;
+}
+
+export interface TradeRecord extends Trade {
+  stock: string;
+  positionType: 'LONG' | 'SHORT';
+  entryPrice?: number;
+  holdingPeriod?: number;
+  gameId: string;
+}
+
 export interface GameState {
   // Data
   fullData: OhlcData[];
@@ -150,7 +277,19 @@ export interface GameState {
   totalClosedTrades: number; // Total number of closed trades (with P&L)
   totalWinningTrades: number; // Total number of profitable trades
   totalLosingTrades: number; // Total number of losing trades
-  
+
+  // Achievement System
+  achievementState: AchievementState;
+
+  // Detailed Statistics
+  detailedStats: DetailedStats;
+
+  // Trade History (persisted, max 1000 entries)
+  tradeHistory: TradeRecord[];
+
+  // Current game session ID
+  currentGameId: string;
+
   // Orders
   pendingOrders: PendingOrder[];
 
@@ -231,6 +370,14 @@ export interface GameState {
 
     // Strategy Management
     setStrategySettings: (settings: Partial<StrategySettings>) => void;
+
+    // Achievement Actions
+    checkAchievements: () => void;
+    dismissAchievementToast: (id: string) => void;
+
+    // Statistics Actions
+    exportStatsCSV: () => void;
+    resetAllStats: () => void;
 
     reset: () => void;
   };
