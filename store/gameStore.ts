@@ -2,6 +2,9 @@ import { create } from 'zustand';
 import { GameState, CONSTANTS, ActionType, OrderType, PendingOrder, Drawing, Trade, TooltipMode, DrawingType, DrawingPoint, StrategySettings, ActiveStrategyState, StrategyType, MarketType } from '../types';
 import { generateMarketData, calculateEquity } from '../utils/market';
 import { stockDataManager } from '../utils/stockDataManager';
+import { loadAchievementState, loadDetailedStats, loadTradeHistory, saveAchievementState, saveDetailedStats, saveTradeHistory } from '../utils/persistence';
+import { DEFAULT_DETAILED_STATS, updateStatsOnTrade, updateStatsOnGameEnd } from '../utils/statsCalculator';
+import { ACHIEVEMENTS, checkAchievementUnlock } from '../utils/achievements';
 
 const generateId = () => Math.random().toString(36).substr(2, 9);
 
@@ -81,6 +84,15 @@ export const useGameStore = create<GameState>((set, get) => ({
   isInitializing: false,
   stocksDownloadProgress: 0,
   availableStocksCount: 0,
+
+  // Achievement System
+  achievementState: loadAchievementState() || {
+    achievements: {},
+    newlyUnlocked: []
+  },
+  detailedStats: loadDetailedStats() || DEFAULT_DETAILED_STATS,
+  tradeHistory: loadTradeHistory(),
+  currentGameId: crypto.randomUUID(),
 
   actions: {
     // Strategy Management
@@ -263,6 +275,17 @@ export const useGameStore = create<GameState>((set, get) => ({
             ? (closedTrades.filter(t => (t.pnl || 0) > 0).length / closedTrades.length) * 100
             : 0;
 
+        // --- UPDATE GAME END STATISTICS ---
+        const currentState = get();
+        const updatedStats = updateStatsOnGameEnd(
+          currentState.detailedStats,
+          finalCash - state.initialCash,
+          (finalCash - state.initialCash) / state.initialCash,
+          benchmarkReturn / 100
+        );
+        set({ detailedStats: updatedStats });
+        saveDetailedStats(updatedStats);
+
         set({
           cash: finalCash,
           shares: finalShares,
@@ -280,6 +303,9 @@ export const useGameStore = create<GameState>((set, get) => ({
             realizedPnL: finalRealizedPnL
           }
         });
+
+        // Check achievements on game end
+        get().actions.checkAchievements();
         return;
       }
 
@@ -552,14 +578,37 @@ export const useGameStore = create<GameState>((set, get) => ({
            }
 
            if (executed) {
-               newTrades.push({
+               const executedTrade: Trade = {
                    id: generateId(),
                    time,
                    action: order.action,
                    price: executionPrice,
                    shares: order.shares,
                    pnl: tradePnL
-               });
+               };
+               newTrades.push(executedTrade);
+
+               // --- UPDATE STATISTICS (for pending orders) ---
+               const currentState = get();
+               const updatedStats = updateStatsOnTrade(
+                 currentState.detailedStats,
+                 executedTrade,
+                 newTrades,
+                 currentState.currentStock
+               );
+               set({ detailedStats: updatedStats });
+               saveDetailedStats(updatedStats);
+
+               // Save trade to history
+               const tradeRecord = {
+                 ...executedTrade,
+                 gameId: currentState.currentGameId,
+                 symbol: currentState.currentStock,
+                 timestamp: Date.now()
+               };
+               const updatedHistory = [tradeRecord, ...currentState.tradeHistory].slice(0, 1000);
+               set({ tradeHistory: updatedHistory });
+               saveTradeHistory(updatedHistory);
            }
         }
 
@@ -696,6 +745,9 @@ export const useGameStore = create<GameState>((set, get) => ({
         activeStrategyState: newActiveState, // ✅ Update strategy tracking
         equityHistory: [...equityHistory, { time: nextCandle.time, equity: currentEquity }]
       });
+
+      // Check achievements after candle update
+      get().actions.checkAchievements();
 
       if (marginCallTriggered) {
         alert(`⚠️ MARGIN CALL!\nPosition liquidated at ${liquidationPrice.toFixed(2)}.\n(Your equity hit worst-case level during this candle)`);
@@ -1006,6 +1058,32 @@ export const useGameStore = create<GameState>((set, get) => ({
                 pendingOrders: newPendingOrders,
                 activeStrategyState: nextActiveState
             });
+
+            // --- UPDATE STATISTICS ---
+            const currentState = get();
+            const updatedStats = updateStatsOnTrade(
+              currentState.detailedStats,
+              newTrade,
+              currentState.trades,
+              currentState.currentStock
+            );
+            set({ detailedStats: updatedStats });
+            saveDetailedStats(updatedStats);
+
+            // Save trade to history
+            const tradeRecord = {
+              ...newTrade,
+              gameId: currentState.currentGameId,
+              symbol: currentState.currentStock,
+              timestamp: Date.now()
+            };
+            const updatedHistory = [tradeRecord, ...currentState.tradeHistory].slice(0, 1000);
+            set({ tradeHistory: updatedHistory });
+            saveTradeHistory(updatedHistory);
+
+            // Check achievements
+            get().actions.checkAchievements();
+
             // Auto-advance candle after successful market order
             get().actions.nextCandle();
         }
@@ -1342,7 +1420,129 @@ export const useGameStore = create<GameState>((set, get) => ({
         totalClosedTrades: 0,
         totalWinningTrades: 0,
         totalLosingTrades: 0,
+        currentGameId: crypto.randomUUID() // Generate new game ID
       });
+    },
+
+    // ===== ACHIEVEMENT & STATISTICS ACTIONS =====
+    checkAchievements: () => {
+      const state = get();
+      const { achievementState, detailedStats, trades, cash, initialCash } = state;
+
+      const newlyUnlocked: string[] = [];
+
+      Object.values(ACHIEVEMENTS).forEach(achievement => {
+        // Skip if already unlocked
+        if (achievementState.achievements[achievement.id]?.unlocked) {
+          return;
+        }
+
+        const isUnlocked = checkAchievementUnlock(achievement, {
+          detailedStats,
+          trades,
+          currentCash: cash,
+          initialCash
+        });
+
+        if (isUnlocked) {
+          console.log(`🏆 Achievement Unlocked: ${achievement.title}`);
+          newlyUnlocked.push(achievement.id);
+        }
+      });
+
+      if (newlyUnlocked.length > 0) {
+        const updatedAchievements = { ...achievementState.achievements };
+        newlyUnlocked.forEach(id => {
+          updatedAchievements[id] = {
+            achievementId: id,
+            unlocked: true,
+            unlockedAt: Date.now(),
+            progress: 100
+          };
+        });
+
+        const newState = {
+          achievements: updatedAchievements,
+          newlyUnlocked: [...achievementState.newlyUnlocked, ...newlyUnlocked]
+        };
+
+        set({ achievementState: newState });
+        saveAchievementState(newState);
+      }
+    },
+
+    dismissAchievementToast: (id: string) => {
+      const state = get();
+      const newlyUnlocked = state.achievementState.newlyUnlocked.filter(achId => achId !== id);
+      set({
+        achievementState: {
+          ...state.achievementState,
+          newlyUnlocked
+        }
+      });
+      saveAchievementState({
+        ...state.achievementState,
+        newlyUnlocked
+      });
+    },
+
+    exportStatsCSV: () => {
+      const state = get();
+      const { tradeHistory } = state;
+
+      if (tradeHistory.length === 0) {
+        alert('No trades to export');
+        return;
+      }
+
+      // CSV Header
+      const header = 'Timestamp,Date,Game ID,Symbol,Action,Price,Shares,P&L\n';
+
+      // CSV Rows
+      const rows = tradeHistory.map(trade => {
+        const date = new Date(trade.timestamp).toLocaleString();
+        const pnl = trade.pnl !== undefined ? trade.pnl.toFixed(2) : 'N/A';
+        return `${trade.timestamp},${date},${trade.gameId},${trade.symbol},${trade.action},${trade.price.toFixed(2)},${trade.shares},${pnl}`;
+      }).join('\n');
+
+      const csv = header + rows;
+
+      // Download CSV
+      const blob = new Blob([csv], { type: 'text/csv' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `trademaster-history-${Date.now()}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      console.log('📊 Exported', tradeHistory.length, 'trades to CSV');
+    },
+
+    resetAllStats: () => {
+      if (!confirm('⚠️ Are you sure you want to reset ALL statistics and achievements? This cannot be undone!')) {
+        return;
+      }
+
+      const emptyState = {
+        achievements: {},
+        newlyUnlocked: []
+      };
+
+      set({
+        achievementState: emptyState,
+        detailedStats: DEFAULT_DETAILED_STATS,
+        tradeHistory: []
+      });
+
+      saveAchievementState(emptyState);
+      saveDetailedStats(DEFAULT_DETAILED_STATS);
+      saveTradeHistory([]);
+
+      console.log('🗑️ All stats and achievements reset');
+      alert('✅ All statistics and achievements have been reset');
     }
   }
 }));

@@ -174,13 +174,13 @@ export enum AchievementCondition {
 
 export interface Achievement {
   id: string;
-  name: string;
+  title: string;
   description: string;
   category: AchievementCategory;
   icon: string;
   condition: AchievementCondition;
   threshold: number;
-  secret?: boolean;
+  hidden?: boolean;
 }
 
 export interface AchievementProgress {

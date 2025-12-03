@@ -1,15 +1,17 @@
 
 import React, { useState } from 'react';
 import { useGameStore } from '../store/gameStore';
-import { TrendingUp, TrendingDown, DollarSign, Wallet, RefreshCw, Briefcase, Activity, User } from 'lucide-react';
+import { TrendingUp, TrendingDown, DollarSign, Wallet, RefreshCw, Briefcase, Activity, User, Trophy } from 'lucide-react';
 import { calculateEquity } from '../utils/market';
 import { formatPrice } from '../utils/format';
 import { AccountPanel } from './AccountPanel';
+import { AchievementsPanel } from './AchievementsPanel';
 import { CONSTANTS } from '../types';
 
 export const Header: React.FC = () => {
   const [showAccountPanel, setShowAccountPanel] = useState(false);
-  const { cash, shares, avgEntryPrice, fullData, currentIndex, initialCash, realizedPnL, currentStock, actions } = useGameStore();
+  const [showAchievementsPanel, setShowAchievementsPanel] = useState(false);
+  const { cash, shares, avgEntryPrice, fullData, currentIndex, initialCash, realizedPnL, currentStock, achievementState, actions } = useGameStore();
   const currentPrice = fullData[currentIndex]?.close || 0;
 
   // Calculate candle progress (subtract initial history to show playable progress)
@@ -23,6 +25,10 @@ export const Header: React.FC = () => {
   // Position Stats
   const hasPosition = Math.abs(shares) > 0.0001;
   const unrealizedPnL = hasPosition ? (shares > 0 ? (currentPrice - avgEntryPrice) * shares : (avgEntryPrice - currentPrice) * Math.abs(shares)) : 0;
+
+  // Achievement Stats
+  const unlockedCount = Object.values(achievementState.achievements).filter(a => a.unlocked).length;
+  const hasNewAchievements = achievementState.newlyUnlocked.length > 0;
 
   return (
     <>
@@ -109,8 +115,23 @@ export const Header: React.FC = () => {
             colored
           />
 
-          {/* Account Button */}
+          {/* Achievements Button */}
           <div className="h-8 w-px bg-slate-700"></div>
+          <button
+            onClick={() => setShowAchievementsPanel(true)}
+            className="relative flex items-center space-x-2 px-3 py-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-lg transition-colors"
+            title="Achievements"
+          >
+            <Trophy className="w-4 h-4 text-amber-400" />
+            <span className="text-sm font-semibold text-slate-300 hidden lg:block">
+              {unlockedCount}/20
+            </span>
+            {hasNewAchievements && (
+              <span className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full border-2 border-slate-900 animate-pulse" />
+            )}
+          </button>
+
+          {/* Account Button */}
           <button
             onClick={() => setShowAccountPanel(true)}
             className="flex items-center space-x-2 px-3 py-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-lg transition-colors"
@@ -123,6 +144,7 @@ export const Header: React.FC = () => {
       </header>
 
       <AccountPanel isOpen={showAccountPanel} onClose={() => setShowAccountPanel(false)} />
+      <AchievementsPanel isOpen={showAchievementsPanel} onClose={() => setShowAchievementsPanel(false)} />
     </>
   );
 };

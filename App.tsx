@@ -5,6 +5,7 @@ import { TradingChart } from './components/TradingChart';
 import { RightPanel } from './components/RightPanel';
 import { SummaryModal } from './components/SummaryModal';
 import { FloatingPlayback } from './components/FloatingPlayback';
+import { AchievementToast } from './components/AchievementToast';
 import { useGameStore } from './store/gameStore';
 
 const App: React.FC = () => {
@@ -75,6 +76,9 @@ const App: React.FC = () => {
 
       {/* Floating Playback Controls */}
       <FloatingPlayback />
+
+      {/* Achievement Toast Notifications */}
+      <AchievementToast />
     </div>
   );
 };

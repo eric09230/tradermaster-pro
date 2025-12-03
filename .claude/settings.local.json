@@ -8,7 +8,12 @@
       "WebSearch",
       "Bash(git init:*)",
       "Bash(git add:*)",
-      "Bash(del nul)"
+      "Bash(del nul)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: TradeMaster Pro v1.0\n\n✨ 核心功能:\n- 交易模擬系統（多空雙向交易）\n- 236支股票，5年歷史數據\n- 三種訂單類型（Market/Limit/Stop）\n- 自動策略系統（止損/止盈/追蹤止損）\n- 保證金交易與 Margin Call 機制\n- 懶加載系統（按需下載股票數據）\n\n🎨 UI/UX:\n- 完整的圖表系統（lightweight-charts）\n- 5種技術指標（SMA、布林帶）\n- 繪圖工具（趨勢線、射線、斐波那契、價格區間）\n- 磁吸模式（Magnet Mode）\n- 全螢幕模式\n\n📊 數據:\n- 多市場支援（美股、台股、加密貨幣）\n- 即時統計分析\n- 交易歷史記錄\n\nGenerated with Claude Code\nEOF\n)\")",
+      "Bash(git branch:*)",
+      "Bash(git remote add:*)",
+      "Bash(git push:*)",
+      "Bash(git commit:*)"
     ],
     "deny": [],
     "ask": []

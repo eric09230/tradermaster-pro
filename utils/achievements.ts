@@ -9,195 +9,213 @@ import {
 // Achievement Definitions (20 Achievements)
 // ========================================
 
-export const ACHIEVEMENTS: Achievement[] = [
+const ACHIEVEMENTS_ARRAY: Achievement[] = [
   // ========== BASIC (5) ==========
   {
     id: 'first_trade',
-    name: 'First Steps',
+    title: 'First Steps',
     description: 'Complete your first trade',
     category: AchievementCategory.BASIC,
     icon: '🎯',
     condition: AchievementCondition.TOTAL_TRADES,
-    threshold: 1
+    threshold: 1,
+    hidden: false
   },
   {
     id: 'first_win',
-    name: 'Taste of Victory',
+    title: 'Taste of Victory',
     description: 'Win your first profitable trade',
     category: AchievementCategory.BASIC,
     icon: '💰',
     condition: AchievementCondition.WINNING_TRADES,
-    threshold: 1
+    threshold: 1,
+    hidden: false
   },
   {
     id: 'ten_trades',
-    name: 'Getting Started',
+    title: 'Getting Started',
     description: 'Complete 10 trades',
     category: AchievementCategory.BASIC,
     icon: '📈',
     condition: AchievementCondition.TOTAL_TRADES,
-    threshold: 10
+    threshold: 10,
+    hidden: false
   },
   {
     id: 'first_short',
-    name: 'Bear Mode',
+    title: 'Bear Mode',
     description: 'Complete your first short trade',
     category: AchievementCategory.BASIC,
     icon: '🐻',
     condition: AchievementCondition.SHORT_TRADES,
-    threshold: 1
+    threshold: 1,
+    hidden: false
   },
   {
     id: 'first_game_win',
-    name: 'Session Winner',
+    title: 'Session Winner',
     description: 'Finish a game session with profit',
     category: AchievementCategory.BASIC,
     icon: '🏁',
     condition: AchievementCondition.GAMES_PLAYED,
-    threshold: 1 // Special condition: must be winning game
+    threshold: 1,
+    hidden: false
   },
 
   // ========== ADVANCED (5) ==========
   {
     id: 'fifty_trades',
-    name: 'Active Trader',
+    title: 'Active Trader',
     description: 'Complete 50 trades',
     category: AchievementCategory.ADVANCED,
     icon: '📊',
     condition: AchievementCondition.TOTAL_TRADES,
-    threshold: 50
+    threshold: 50,
+    hidden: false
   },
   {
     id: 'win_streak_3',
-    name: 'Hot Streak',
+    title: 'Hot Streak',
     description: 'Win 3 trades in a row',
     category: AchievementCategory.ADVANCED,
     icon: '🔥',
     condition: AchievementCondition.WIN_STREAK,
-    threshold: 3
+    threshold: 3,
+    hidden: false
   },
   {
     id: 'beat_market',
-    name: 'Alpha Hunter',
+    title: 'Alpha Hunter',
     description: 'Beat the market benchmark',
     category: AchievementCategory.ADVANCED,
     icon: '🎯',
     condition: AchievementCondition.BEAT_MARKET,
-    threshold: 1
+    threshold: 1,
+    hidden: false
   },
   {
     id: 'fifty_percent_win_rate',
-    name: 'Balanced Trader',
+    title: 'Balanced Trader',
     description: 'Maintain 50%+ win rate (min 20 trades)',
     category: AchievementCategory.ADVANCED,
     icon: '⚖️',
     condition: AchievementCondition.WIN_RATE,
-    threshold: 50
+    threshold: 50,
+    hidden: false
   },
   {
     id: 'thousand_profit',
-    name: 'Four Figures',
+    title: 'Four Figures',
     description: 'Accumulate $1,000 in realized profits',
     category: AchievementCategory.ADVANCED,
     icon: '💵',
     condition: AchievementCondition.TOTAL_PROFIT,
-    threshold: 1000
+    threshold: 1000,
+    hidden: false
   },
 
   // ========== EXPERT (5) ==========
   {
     id: 'hundred_trades',
-    name: 'Seasoned Trader',
+    title: 'Seasoned Trader',
     description: 'Complete 100 trades',
     category: AchievementCategory.EXPERT,
     icon: '🎓',
     condition: AchievementCondition.TOTAL_TRADES,
-    threshold: 100
+    threshold: 100,
+    hidden: false
   },
   {
     id: 'win_streak_5',
-    name: 'On Fire',
+    title: 'On Fire',
     description: 'Win 5 trades in a row',
     category: AchievementCategory.EXPERT,
     icon: '🔥',
     condition: AchievementCondition.WIN_STREAK,
-    threshold: 5
+    threshold: 5,
+    hidden: false
   },
   {
     id: 'sixty_percent_win_rate',
-    name: 'Edge Master',
+    title: 'Edge Master',
     description: 'Maintain 60%+ win rate (min 30 trades)',
     category: AchievementCategory.EXPERT,
     icon: '⚡',
     condition: AchievementCondition.WIN_RATE,
-    threshold: 60
+    threshold: 60,
+    hidden: false
   },
   {
     id: 'ten_k_profit',
-    name: 'Five Figures',
+    title: 'Five Figures',
     description: 'Accumulate $10,000 in realized profits',
     category: AchievementCategory.EXPERT,
     icon: '💎',
     condition: AchievementCondition.TOTAL_PROFIT,
-    threshold: 10000
+    threshold: 10000,
+    hidden: false
   },
   {
     id: 'profit_factor_2',
-    name: 'Risk Manager',
+    title: 'Risk Manager',
     description: 'Achieve profit factor of 2.0+',
     category: AchievementCategory.EXPERT,
     icon: '🛡️',
     condition: AchievementCondition.PROFIT_FACTOR,
-    threshold: 2.0
+    threshold: 2.0,
+    hidden: false
   },
 
   // ========== MASTER (5) ==========
   {
     id: 'five_hundred_trades',
-    name: 'Trading Legend',
+    title: 'Trading Legend',
     description: 'Complete 500 trades',
     category: AchievementCategory.MASTER,
     icon: '👑',
     condition: AchievementCondition.TOTAL_TRADES,
-    threshold: 500
+    threshold: 500,
+    hidden: false
   },
   {
     id: 'win_streak_10',
-    name: 'Unstoppable',
+    title: 'Unstoppable',
     description: 'Win 10 trades in a row',
     category: AchievementCategory.MASTER,
     icon: '🚀',
     condition: AchievementCondition.WIN_STREAK,
-    threshold: 10
+    threshold: 10,
+    hidden: false
   },
   {
     id: 'perfect_game',
-    name: 'Flawless Victory',
+    title: 'Flawless Victory',
     description: 'Complete a game with 100% win rate (min 5 trades)',
     category: AchievementCategory.MASTER,
     icon: '🏆',
     condition: AchievementCondition.NO_LOSS_GAME,
     threshold: 1,
-    secret: true
+    hidden: true
   },
   {
     id: 'hundred_k_profit',
-    name: 'Six Figures',
+    title: 'Six Figures',
     description: 'Accumulate $100,000 in realized profits',
     category: AchievementCategory.MASTER,
     icon: '💰',
     condition: AchievementCondition.TOTAL_PROFIT,
-    threshold: 100000
+    threshold: 100000,
+    hidden: false
   },
   {
     id: 'seventy_percent_win_rate',
-    name: 'Market Wizard',
+    title: 'Market Wizard',
     description: 'Maintain 70%+ win rate (min 50 trades)',
     category: AchievementCategory.MASTER,
     icon: '🧙',
     condition: AchievementCondition.WIN_RATE,
     threshold: 70,
-    secret: true
+    hidden: true
   }
 ];
 
@@ -285,8 +303,14 @@ export function checkAchievementCondition(
 // Get Achievement by ID
 // ========================================
 
+// Convert array to object for O(1) lookup
+export const ACHIEVEMENTS: Record<string, Achievement> = ACHIEVEMENTS_ARRAY.reduce((acc, achievement) => {
+  acc[achievement.id] = achievement;
+  return acc;
+}, {} as Record<string, Achievement>);
+
 export function getAchievementById(id: string): Achievement | undefined {
-  return ACHIEVEMENTS.find(a => a.id === id);
+  return ACHIEVEMENTS[id];
 }
 
 // ========================================
@@ -294,7 +318,7 @@ export function getAchievementById(id: string): Achievement | undefined {
 // ========================================
 
 export function getAchievementsByCategory(category: AchievementCategory): Achievement[] {
-  return ACHIEVEMENTS.filter(a => a.category === category);
+  return Object.values(ACHIEVEMENTS).filter(a => a.category === category);
 }
 
 // ========================================
@@ -360,4 +384,37 @@ export function calculateProgress(
   }
 
   return Math.min(current, threshold);
+}
+
+// ========================================
+// Check if Achievement should be unlocked
+// ========================================
+
+export function checkAchievementUnlock(
+  achievement: Achievement,
+  context: {
+    detailedStats: DetailedStats;
+    trades: any[];
+    currentCash: number;
+    initialCash: number;
+  }
+): boolean {
+  const { detailedStats, trades, currentCash, initialCash } = context;
+
+  // Calculate current game stats if needed
+  const closedTrades = trades.filter(t => t.pnl !== undefined);
+  const totalReturn = initialCash > 0 ? ((currentCash - initialCash) / initialCash) * 100 : 0;
+  const winRate = closedTrades.length > 0
+    ? (closedTrades.filter(t => (t.pnl || 0) > 0).length / closedTrades.length) * 100
+    : 0;
+
+  const currentGameStats = {
+    totalReturn,
+    benchmarkReturn: 0, // Not available here
+    tradesCount: trades.length,
+    winRate,
+    realizedPnL: closedTrades.reduce((sum, t) => sum + (t.pnl || 0), 0)
+  };
+
+  return checkAchievementCondition(achievement, detailedStats, currentGameStats);
 }
