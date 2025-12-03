@@ -1,0 +1,1930 @@
+{
+  "version": "1.1.0",
+  "totalStocks": 236,
+  "stocks": {
+    "AAPL": {
+      "sector": "Technology",
+      "avgVolume": 102802636,
+      "candleCount": 2515,
+      "volatility": 0.018348,
+      "fileSize": 105827
+    },
+    "MSFT": {
+      "sector": "Technology",
+      "avgVolume": 27607743,
+      "candleCount": 2515,
+      "volatility": 0.016881,
+      "fileSize": 106604
+    },
+    "NVDA": {
+      "sector": "Semiconductors",
+      "avgVolume": 459402441,
+      "candleCount": 2515,
+      "volatility": 0.031448,
+      "fileSize": 98868
+    },
+    "GOOGL": {
+      "sector": "Technology",
+      "avgVolume": 34526285,
+      "candleCount": 2515,
+      "volatility": 0.018155,
+      "fileSize": 103695
+    },
+    "AMZN": {
+      "sector": "Consumer",
+      "avgVolume": 73368922,
+      "candleCount": 2515,
+      "volatility": 0.020712,
+      "fileSize": 104903
+    },
+    "META": {
+      "sector": "Technology",
+      "avgVolume": 21768699,
+      "candleCount": 2515,
+      "volatility": 0.024263,
+      "fileSize": 108699
+    },
+    "TSLA": {
+      "sector": "Automotive",
+      "avgVolume": 115295051,
+      "candleCount": 2515,
+      "volatility": 0.037334,
+      "fileSize": 105597
+    },
+    "AMD": {
+      "sector": "Semiconductors",
+      "avgVolume": 61244884,
+      "candleCount": 2515,
+      "volatility": 0.037324,
+      "fileSize": 101566
+    },
+    "NFLX": {
+      "sector": "Media",
+      "avgVolume": 75317846,
+      "candleCount": 2515,
+      "volatility": 0.026454,
+      "fileSize": 99683
+    },
+    "INTC": {
+      "sector": "Technology",
+      "avgVolume": 39575097,
+      "candleCount": 2515,
+      "volatility": 0.025269,
+      "fileSize": 99383
+    },
+    "CSCO": {
+      "sector": "Technology",
+      "avgVolume": 21480223,
+      "candleCount": 2515,
+      "volatility": 0.015852,
+      "fileSize": 99369
+    },
+    "ORCL": {
+      "sector": "Technology",
+      "avgVolume": 12514151,
+      "candleCount": 2515,
+      "volatility": 0.020585,
+      "fileSize": 100703
+    },
+    "CRM": {
+      "sector": "Technology",
+      "avgVolume": 6314336,
+      "candleCount": 2515,
+      "volatility": 0.021999,
+      "fileSize": 104821
+    },
+    "AVGO": {
+      "sector": "Technology",
+      "avgVolume": 27791861,
+      "candleCount": 2515,
+      "volatility": 0.024456,
+      "fileSize": 100968
+    },
+    "QCOM": {
+      "sector": "Technology",
+      "avgVolume": 10262077,
+      "candleCount": 2515,
+      "volatility": 0.023643,
+      "fileSize": 102927
+    },
+    "TXN": {
+      "sector": "Technology",
+      "avgVolume": 5418830,
+      "candleCount": 2515,
+      "volatility": 0.01876,
+      "fileSize": 104533
+    },
+    "ADBE": {
+      "sector": "Technology",
+      "avgVolume": 3047129,
+      "candleCount": 2515,
+      "volatility": 0.021282,
+      "fileSize": 105805
+    },
+    "UBER": {
+      "sector": "Other",
+      "avgVolume": 23729539,
+      "candleCount": 1651,
+      "volatility": 0.032571,
+      "fileSize": 64922
+    },
+    "PYPL": {
+      "sector": "Finance",
+      "avgVolume": 10746869,
+      "candleCount": 2515,
+      "volatility": 0.024081,
+      "fileSize": 100673
+    },
+    "ABNB": {
+      "sector": "Consumer",
+      "avgVolume": 5887292,
+      "candleCount": 1250,
+      "volatility": 0.029742,
+      "fileSize": 52695
+    },
+    "JPM": {
+      "sector": "Finance",
+      "avgVolume": 13329924,
+      "candleCount": 2515,
+      "volatility": 0.017414,
+      "fileSize": 105892
+    },
+    "BAC": {
+      "sector": "Finance",
+      "avgVolume": 60205357,
+      "candleCount": 2515,
+      "volatility": 0.019715,
+      "fileSize": 99683
+    },
+    "WFC": {
+      "sector": "Finance",
+      "avgVolume": 22982048,
+      "candleCount": 2515,
+      "volatility": 0.020257,
+      "fileSize": 99369
+    },
+    "GS": {
+      "sector": "Finance",
+      "avgVolume": 2882692,
+      "candleCount": 2515,
+      "volatility": 0.01872,
+      "fileSize": 106273
+    },
+    "MS": {
+      "sector": "Finance",
+      "avgVolume": 9809336,
+      "candleCount": 2515,
+      "volatility": 0.020065,
+      "fileSize": 99499
+    },
+    "C": {
+      "sector": "Finance",
+      "avgVolume": 18457460,
+      "candleCount": 2515,
+      "volatility": 0.02109,
+      "fileSize": 99331
+    },
+    "BLK": {
+      "sector": "Finance",
+      "avgVolume": 670747,
+      "candleCount": 2515,
+      "volatility": 0.017507,
+      "fileSize": 104977
+    },
+    "SCHW": {
+      "sector": "Finance",
+      "avgVolume": 9097696,
+      "candleCount": 2515,
+      "volatility": 0.021362,
+      "fileSize": 97446
+    },
+    "AXP": {
+      "sector": "Finance",
+      "avgVolume": 3743865,
+      "candleCount": 2515,
+      "volatility": 0.019978,
+      "fileSize": 103740
+    },
+    "USB": {
+      "sector": "Finance",
+      "avgVolume": 8042783,
+      "candleCount": 2515,
+      "volatility": 0.019096,
+      "fileSize": 97461
+    },
+    "PNC": {
+      "sector": "Finance",
+      "avgVolume": 2263681,
+      "candleCount": 2515,
+      "volatility": 0.018766,
+      "fileSize": 105658
+    },
+    "TFC": {
+      "sector": "Finance",
+      "avgVolume": 6455070,
+      "candleCount": 2515,
+      "volatility": 0.021247,
+      "fileSize": 97223
+    },
+    "COF": {
+      "sector": "Finance",
+      "avgVolume": 3012105,
+      "candleCount": 2515,
+      "volatility": 0.02331,
+      "fileSize": 101492
+    },
+    "BK": {
+      "sector": "Finance",
+      "avgVolume": 4923942,
+      "candleCount": 2515,
+      "volatility": 0.017174,
+      "fileSize": 97322
+    },
+    "STT": {
+      "sector": "Finance",
+      "avgVolume": 2402652,
+      "candleCount": 2515,
+      "volatility": 0.020943,
+      "fileSize": 97695
+    },
+    "KEY": {
+      "sector": "Finance",
+      "avgVolume": 12658351,
+      "candleCount": 2515,
+      "volatility": 0.025229,
+      "fileSize": 98207
+    },
+    "CFG": {
+      "sector": "Finance",
+      "avgVolume": 5204824,
+      "candleCount": 2515,
+      "volatility": 0.024247,
+      "fileSize": 96989
+    },
+    "HBAN": {
+      "sector": "Finance",
+      "avgVolume": 14031010,
+      "candleCount": 2515,
+      "volatility": 0.021835,
+      "fileSize": 97252
+    },
+    "RF": {
+      "sector": "Finance",
+      "avgVolume": 11832981,
+      "candleCount": 2515,
+      "volatility": 0.022934,
+      "fileSize": 97201
+    },
+    "MTB": {
+      "sector": "Finance",
+      "avgVolume": 1003088,
+      "candleCount": 2515,
+      "volatility": 0.020837,
+      "fileSize": 105190
+    },
+    "FITB": {
+      "sector": "Finance",
+      "avgVolume": 6009052,
+      "candleCount": 2515,
+      "volatility": 0.023004,
+      "fileSize": 97126
+    },
+    "CMA": {
+      "sector": "Finance",
+      "avgVolume": 1984181,
+      "candleCount": 2515,
+      "volatility": 0.026099,
+      "fileSize": 96707
+    },
+    "ZION": {
+      "sector": "Finance",
+      "avgVolume": 2349013,
+      "candleCount": 2515,
+      "volatility": 0.025093,
+      "fileSize": 96814
+    },
+    "NTRS": {
+      "sector": "Finance",
+      "avgVolume": 1195132,
+      "candleCount": 2515,
+      "volatility": 0.019279,
+      "fileSize": 99126
+    },
+    "V": {
+      "sector": "Finance",
+      "avgVolume": 7877925,
+      "candleCount": 2515,
+      "volatility": 0.015414,
+      "fileSize": 105442
+    },
+    "MA": {
+      "sector": "Finance",
+      "avgVolume": 3483306,
+      "candleCount": 2515,
+      "volatility": 0.01692,
+      "fileSize": 105696
+    },
+    "COIN": {
+      "sector": "Finance",
+      "avgVolume": 11000376,
+      "candleCount": 1166,
+      "volatility": 0.054537,
+      "fileSize": 48135
+    },
+    "SOFI": {
+      "sector": "Finance",
+      "avgVolume": 43237336,
+      "candleCount": 1235,
+      "volatility": 0.046697,
+      "fileSize": 46110
+    },
+    "UNH": {
+      "sector": "Healthcare",
+      "avgVolume": 4293551,
+      "candleCount": 2515,
+      "volatility": 0.018278,
+      "fileSize": 106606
+    },
+    "JNJ": {
+      "sector": "Healthcare",
+      "avgVolume": 7770644,
+      "candleCount": 2515,
+      "volatility": 0.011586,
+      "fileSize": 106940
+    },
+    "LLY": {
+      "sector": "Healthcare",
+      "avgVolume": 4032124,
+      "candleCount": 2515,
+      "volatility": 0.018564,
+      "fileSize": 103935
+    },
+    "ABBV": {
+      "sector": "Healthcare",
+      "avgVolume": 6917835,
+      "candleCount": 2515,
+      "volatility": 0.016502,
+      "fileSize": 102329
+    },
+    "MRK": {
+      "sector": "Healthcare",
+      "avgVolume": 10858990,
+      "candleCount": 2515,
+      "volatility": 0.014263,
+      "fileSize": 100201
+    },
+    "TMO": {
+      "sector": "Healthcare",
+      "avgVolume": 1628066,
+      "candleCount": 2515,
+      "volatility": 0.016349,
+      "fileSize": 106293
+    },
+    "ABT": {
+      "sector": "Healthcare",
+      "avgVolume": 6197120,
+      "candleCount": 2515,
+      "volatility": 0.014919,
+      "fileSize": 102032
+    },
+    "DHR": {
+      "sector": "Healthcare",
+      "avgVolume": 3407656,
+      "candleCount": 2515,
+      "volatility": 0.015756,
+      "fileSize": 103747
+    },
+    "PFE": {
+      "sector": "Healthcare",
+      "avgVolume": 30943930,
+      "candleCount": 2515,
+      "volatility": 0.015076,
+      "fileSize": 99549
+    },
+    "AMGN": {
+      "sector": "Healthcare",
+      "avgVolume": 2920958,
+      "candleCount": 2515,
+      "volatility": 0.015613,
+      "fileSize": 106697
+    },
+    "BMY": {
+      "sector": "Healthcare",
+      "avgVolume": 11512425,
+      "candleCount": 2515,
+      "volatility": 0.015851,
+      "fileSize": 98104
+    },
+    "CVS": {
+      "sector": "Healthcare",
+      "avgVolume": 8049324,
+      "candleCount": 2515,
+      "volatility": 0.017969,
+      "fileSize": 98013
+    },
+    "MDT": {
+      "sector": "Healthcare",
+      "avgVolume": 5683685,
+      "candleCount": 2515,
+      "volatility": 0.014526,
+      "fileSize": 99381
+    },
+    "GILD": {
+      "sector": "Healthcare",
+      "avgVolume": 8421328,
+      "candleCount": 2515,
+      "volatility": 0.016215,
+      "fileSize": 98091
+    },
+    "CI": {
+      "sector": "Healthcare",
+      "avgVolume": 1849988,
+      "candleCount": 2515,
+      "volatility": 0.019332,
+      "fileSize": 106310
+    },
+    "ISRG": {
+      "sector": "Healthcare",
+      "avgVolume": 2159349,
+      "candleCount": 2515,
+      "volatility": 0.020214,
+      "fileSize": 105168
+    },
+    "VRTX": {
+      "sector": "Healthcare",
+      "avgVolume": 1599035,
+      "candleCount": 2515,
+      "volatility": 0.021267,
+      "fileSize": 104967
+    },
+    "REGN": {
+      "sector": "Healthcare",
+      "avgVolume": 823259,
+      "candleCount": 2515,
+      "volatility": 0.020689,
+      "fileSize": 104742
+    },
+    "ZTS": {
+      "sector": "Healthcare",
+      "avgVolume": 2462296,
+      "candleCount": 2515,
+      "volatility": 0.016382,
+      "fileSize": 103426
+    },
+    "SYK": {
+      "sector": "Healthcare",
+      "avgVolume": 1358080,
+      "candleCount": 2515,
+      "volatility": 0.016357,
+      "fileSize": 105731
+    },
+    "BSX": {
+      "sector": "Healthcare",
+      "avgVolume": 7958019,
+      "candleCount": 2515,
+      "volatility": 0.016424,
+      "fileSize": 97970
+    },
+    "HCA": {
+      "sector": "Healthcare",
+      "avgVolume": 1837191,
+      "candleCount": 2515,
+      "volatility": 0.020414,
+      "fileSize": 103969
+    },
+    "EW": {
+      "sector": "Healthcare",
+      "avgVolume": 4047223,
+      "candleCount": 2515,
+      "volatility": 0.020667,
+      "fileSize": 97884
+    },
+    "ILMN": {
+      "sector": "Healthcare",
+      "avgVolume": 1392103,
+      "candleCount": 2515,
+      "volatility": 0.026953,
+      "fileSize": 105346
+    },
+    "BIIB": {
+      "sector": "Healthcare",
+      "avgVolume": 1497860,
+      "candleCount": 2515,
+      "volatility": 0.026099,
+      "fileSize": 105845
+    },
+    "XOM": {
+      "sector": "Energy",
+      "avgVolume": 17666399,
+      "candleCount": 2515,
+      "volatility": 0.017662,
+      "fileSize": 102018
+    },
+    "CVX": {
+      "sector": "Energy",
+      "avgVolume": 8534662,
+      "candleCount": 2515,
+      "volatility": 0.018582,
+      "fileSize": 105876
+    },
+    "COP": {
+      "sector": "Energy",
+      "avgVolume": 7642395,
+      "candleCount": 2515,
+      "volatility": 0.024364,
+      "fileSize": 99824
+    },
+    "SLB": {
+      "sector": "Energy",
+      "avgVolume": 11225792,
+      "candleCount": 2515,
+      "volatility": 0.025284,
+      "fileSize": 98005
+    },
+    "EOG": {
+      "sector": "Energy",
+      "avgVolume": 3852599,
+      "candleCount": 2515,
+      "volatility": 0.025025,
+      "fileSize": 101988
+    },
+    "MPC": {
+      "sector": "Energy",
+      "avgVolume": 5222850,
+      "candleCount": 2515,
+      "volatility": 0.025798,
+      "fileSize": 100242
+    },
+    "PSX": {
+      "sector": "Energy",
+      "avgVolume": 3003675,
+      "candleCount": 2515,
+      "volatility": 0.022156,
+      "fileSize": 100735
+    },
+    "VLO": {
+      "sector": "Energy",
+      "avgVolume": 4060886,
+      "candleCount": 2515,
+      "volatility": 0.025549,
+      "fileSize": 101020
+    },
+    "OXY": {
+      "sector": "Energy",
+      "avgVolume": 12798014,
+      "candleCount": 2515,
+      "volatility": 0.030683,
+      "fileSize": 97870
+    },
+    "HAL": {
+      "sector": "Energy",
+      "avgVolume": 11002731,
+      "candleCount": 2515,
+      "volatility": 0.029039,
+      "fileSize": 97849
+    },
+    "KMI": {
+      "sector": "Energy",
+      "avgVolume": 15342480,
+      "candleCount": 2515,
+      "volatility": 0.019441,
+      "fileSize": 98944
+    },
+    "WMB": {
+      "sector": "Energy",
+      "avgVolume": 8450018,
+      "candleCount": 2515,
+      "volatility": 0.025168,
+      "fileSize": 97443
+    },
+    "DVN": {
+      "sector": "Energy",
+      "avgVolume": 8747870,
+      "candleCount": 2515,
+      "volatility": 0.032651,
+      "fileSize": 97287
+    },
+    "FANG": {
+      "sector": "Energy",
+      "avgVolume": 2155423,
+      "candleCount": 2515,
+      "volatility": 0.03118,
+      "fileSize": 102785
+    },
+    "BKR": {
+      "sector": "Energy",
+      "avgVolume": 6408324,
+      "candleCount": 2515,
+      "volatility": 0.025975,
+      "fileSize": 97194
+    },
+    "APA": {
+      "sector": "Energy",
+      "avgVolume": 6690393,
+      "candleCount": 2515,
+      "volatility": 0.037053,
+      "fileSize": 96998
+    },
+    "OKE": {
+      "sector": "Energy",
+      "avgVolume": 3166532,
+      "candleCount": 2515,
+      "volatility": 0.026134,
+      "fileSize": 97056
+    },
+    "TRGP": {
+      "sector": "Energy",
+      "avgVolume": 2162277,
+      "candleCount": 2515,
+      "volatility": 0.032757,
+      "fileSize": 98390
+    },
+    "HD": {
+      "sector": "Consumer",
+      "avgVolume": 4232412,
+      "candleCount": 2515,
+      "volatility": 0.015527,
+      "fileSize": 106644
+    },
+    "MCD": {
+      "sector": "Consumer",
+      "avgVolume": 3555810,
+      "candleCount": 2515,
+      "volatility": 0.012833,
+      "fileSize": 106651
+    },
+    "NKE": {
+      "sector": "Consumer",
+      "avgVolume": 8953424,
+      "candleCount": 2515,
+      "volatility": 0.019829,
+      "fileSize": 100732
+    },
+    "SBUX": {
+      "sector": "Consumer",
+      "avgVolume": 8968060,
+      "candleCount": 2515,
+      "volatility": 0.018405,
+      "fileSize": 99292
+    },
+    "LOW": {
+      "sector": "Consumer",
+      "avgVolume": 4246596,
+      "candleCount": 2515,
+      "volatility": 0.018216,
+      "fileSize": 103658
+    },
+    "TJX": {
+      "sector": "Consumer",
+      "avgVolume": 6521722,
+      "candleCount": 2515,
+      "volatility": 0.016428,
+      "fileSize": 98723
+    },
+    "BKNG": {
+      "sector": "Consumer",
+      "avgVolume": 390648,
+      "candleCount": 2515,
+      "volatility": 0.020244,
+      "fileSize": 113639
+    },
+    "CMG": {
+      "sector": "Consumer",
+      "avgVolume": 29518449,
+      "candleCount": 2515,
+      "volatility": 0.022571,
+      "fileSize": 95941
+    },
+    "MAR": {
+      "sector": "Consumer",
+      "avgVolume": 2375361,
+      "candleCount": 2515,
+      "volatility": 0.020726,
+      "fileSize": 104713
+    },
+    "GM": {
+      "sector": "Automotive",
+      "avgVolume": 14031075,
+      "candleCount": 2515,
+      "volatility": 0.023054,
+      "fileSize": 98587
+    },
+    "F": {
+      "sector": "Automotive",
+      "avgVolume": 58525182,
+      "candleCount": 2515,
+      "volatility": 0.023235,
+      "fileSize": 97070
+    },
+    "DHI": {
+      "sector": "Other",
+      "avgVolume": 3745340,
+      "candleCount": 2515,
+      "volatility": 0.02241,
+      "fileSize": 99640
+    },
+    "LEN": {
+      "sector": "Other",
+      "avgVolume": 3023331,
+      "candleCount": 2515,
+      "volatility": 0.023202,
+      "fileSize": 100131
+    },
+    "YUM": {
+      "sector": "Consumer",
+      "avgVolume": 2196088,
+      "candleCount": 2515,
+      "volatility": 0.014425,
+      "fileSize": 102656
+    },
+    "ORLY": {
+      "sector": "Consumer",
+      "avgVolume": 9483563,
+      "candleCount": 2515,
+      "volatility": 0.016671,
+      "fileSize": 98002
+    },
+    "AZO": {
+      "sector": "Consumer",
+      "avgVolume": 243875,
+      "candleCount": 2515,
+      "volatility": 0.016347,
+      "fileSize": 110375
+    },
+    "ROST": {
+      "sector": "Consumer",
+      "avgVolume": 2604702,
+      "candleCount": 2515,
+      "volatility": 0.019896,
+      "fileSize": 101965
+    },
+    "EBAY": {
+      "sector": "Other",
+      "avgVolume": 8190327,
+      "candleCount": 2515,
+      "volatility": 0.01949,
+      "fileSize": 97547
+    },
+    "DPZ": {
+      "sector": "Consumer",
+      "avgVolume": 709341,
+      "candleCount": 2515,
+      "volatility": 0.018901,
+      "fileSize": 104449
+    },
+    "ULTA": {
+      "sector": "Consumer",
+      "avgVolume": 950559,
+      "candleCount": 2515,
+      "volatility": 0.024205,
+      "fileSize": 104786
+    },
+    "LVS": {
+      "sector": "Consumer",
+      "avgVolume": 5347898,
+      "candleCount": 2515,
+      "volatility": 0.024633,
+      "fileSize": 96852
+    },
+    "MGM": {
+      "sector": "Consumer",
+      "avgVolume": 7570763,
+      "candleCount": 2515,
+      "volatility": 0.028702,
+      "fileSize": 97219
+    },
+    "WYNN": {
+      "sector": "Consumer",
+      "avgVolume": 2891680,
+      "candleCount": 2515,
+      "volatility": 0.030441,
+      "fileSize": 101551
+    },
+    "ETSY": {
+      "sector": "Consumer",
+      "avgVolume": 3164868,
+      "candleCount": 2515,
+      "volatility": 0.035468,
+      "fileSize": 98401
+    },
+    "W": {
+      "sector": "Consumer",
+      "avgVolume": 2845086,
+      "candleCount": 2515,
+      "volatility": 0.047131,
+      "fileSize": 99591
+    },
+    "CHWY": {
+      "sector": "Consumer",
+      "avgVolume": 5341776,
+      "candleCount": 1627,
+      "volatility": 0.03908,
+      "fileSize": 62669
+    },
+    "CPRI": {
+      "sector": "Consumer",
+      "avgVolume": 2744823,
+      "candleCount": 2515,
+      "volatility": 0.036904,
+      "fileSize": 96520
+    },
+    "WMT": {
+      "sector": "Consumer",
+      "avgVolume": 23286693,
+      "candleCount": 2515,
+      "volatility": 0.013608,
+      "fileSize": 99783
+    },
+    "PG": {
+      "sector": "Staples",
+      "avgVolume": 8058528,
+      "candleCount": 2515,
+      "volatility": 0.01187,
+      "fileSize": 104008
+    },
+    "KO": {
+      "sector": "Staples",
+      "avgVolume": 14313266,
+      "candleCount": 2515,
+      "volatility": 0.011447,
+      "fileSize": 98838
+    },
+    "PEP": {
+      "sector": "Staples",
+      "avgVolume": 5079431,
+      "candleCount": 2515,
+      "volatility": 0.012225,
+      "fileSize": 106668
+    },
+    "COST": {
+      "sector": "Consumer",
+      "avgVolume": 2338667,
+      "candleCount": 2515,
+      "volatility": 0.013853,
+      "fileSize": 106525
+    },
+    "PM": {
+      "sector": "Staples",
+      "avgVolume": 5162201,
+      "candleCount": 2515,
+      "volatility": 0.015154,
+      "fileSize": 100452
+    },
+    "MO": {
+      "sector": "Staples",
+      "avgVolume": 8526665,
+      "candleCount": 2515,
+      "volatility": 0.014457,
+      "fileSize": 97296
+    },
+    "CL": {
+      "sector": "Staples",
+      "avgVolume": 4208527,
+      "candleCount": 2515,
+      "volatility": 0.012202,
+      "fileSize": 97095
+    },
+    "MDLZ": {
+      "sector": "Staples",
+      "avgVolume": 7480387,
+      "candleCount": 2515,
+      "volatility": 0.013461,
+      "fileSize": 97255
+    },
+    "GIS": {
+      "sector": "Staples",
+      "avgVolume": 4144061,
+      "candleCount": 2515,
+      "volatility": 0.013661,
+      "fileSize": 96936
+    },
+    "KHC": {
+      "sector": "Staples",
+      "avgVolume": 7052955,
+      "candleCount": 2515,
+      "volatility": 0.017044,
+      "fileSize": 97211
+    },
+    "HSY": {
+      "sector": "Staples",
+      "avgVolume": 1250380,
+      "candleCount": 2515,
+      "volatility": 0.014459,
+      "fileSize": 104349
+    },
+    "K": {
+      "sector": "Staples",
+      "avgVolume": 2601731,
+      "candleCount": 2515,
+      "volatility": 0.013375,
+      "fileSize": 96946
+    },
+    "CPB": {
+      "sector": "Staples",
+      "avgVolume": 2734204,
+      "candleCount": 2515,
+      "volatility": 0.015753,
+      "fileSize": 96884
+    },
+    "CAG": {
+      "sector": "Staples",
+      "avgVolume": 4678023,
+      "candleCount": 2515,
+      "volatility": 0.016183,
+      "fileSize": 97034
+    },
+    "BA": {
+      "sector": "Industrial",
+      "avgVolume": 9002454,
+      "candleCount": 2515,
+      "volatility": 0.02611,
+      "fileSize": 106826
+    },
+    "CAT": {
+      "sector": "Industrial",
+      "avgVolume": 3857130,
+      "candleCount": 2515,
+      "volatility": 0.019141,
+      "fileSize": 105144
+    },
+    "GE": {
+      "sector": "Industrial",
+      "avgVolume": 11272597,
+      "candleCount": 2515,
+      "volatility": 0.022414,
+      "fileSize": 101845
+    },
+    "HON": {
+      "sector": "Industrial",
+      "avgVolume": 3344856,
+      "candleCount": 2515,
+      "volatility": 0.014697,
+      "fileSize": 106774
+    },
+    "UPS": {
+      "sector": "Industrial",
+      "avgVolume": 3700570,
+      "candleCount": 2515,
+      "volatility": 0.016984,
+      "fileSize": 105641
+    },
+    "RTX": {
+      "sector": "Industrial",
+      "avgVolume": 6442495,
+      "candleCount": 2515,
+      "volatility": 0.017302,
+      "fileSize": 98989
+    },
+    "LMT": {
+      "sector": "Industrial",
+      "avgVolume": 1410866,
+      "candleCount": 2515,
+      "volatility": 0.014605,
+      "fileSize": 105518
+    },
+    "DE": {
+      "sector": "Industrial",
+      "avgVolume": 2000241,
+      "candleCount": 2515,
+      "volatility": 0.018851,
+      "fileSize": 105399
+    },
+    "MMM": {
+      "sector": "Industrial",
+      "avgVolume": 3613042,
+      "candleCount": 2515,
+      "volatility": 0.016535,
+      "fileSize": 105637
+    },
+    "UNP": {
+      "sector": "Industrial",
+      "avgVolume": 3448636,
+      "candleCount": 2515,
+      "volatility": 0.016009,
+      "fileSize": 105852
+    },
+    "GD": {
+      "sector": "Industrial",
+      "avgVolume": 1322224,
+      "candleCount": 2515,
+      "volatility": 0.014131,
+      "fileSize": 105835
+    },
+    "NOC": {
+      "sector": "Industrial",
+      "avgVolume": 935799,
+      "candleCount": 2515,
+      "volatility": 0.015651,
+      "fileSize": 104902
+    },
+    "CSX": {
+      "sector": "Industrial",
+      "avgVolume": 16482630,
+      "candleCount": 2515,
+      "volatility": 0.017715,
+      "fileSize": 98188
+    },
+    "NSC": {
+      "sector": "Industrial",
+      "avgVolume": 1525555,
+      "candleCount": 2515,
+      "volatility": 0.017629,
+      "fileSize": 105411
+    },
+    "FDX": {
+      "sector": "Industrial",
+      "avgVolume": 2164091,
+      "candleCount": 2515,
+      "volatility": 0.020697,
+      "fileSize": 106330
+    },
+    "EMR": {
+      "sector": "Industrial",
+      "avgVolume": 3225604,
+      "candleCount": 2515,
+      "volatility": 0.017981,
+      "fileSize": 98754
+    },
+    "ETN": {
+      "sector": "Industrial",
+      "avgVolume": 2334239,
+      "candleCount": 2515,
+      "volatility": 0.018582,
+      "fileSize": 102123
+    },
+    "ITW": {
+      "sector": "Industrial",
+      "avgVolume": 1237041,
+      "candleCount": 2515,
+      "volatility": 0.014889,
+      "fileSize": 105599
+    },
+    "PH": {
+      "sector": "Industrial",
+      "avgVolume": 922003,
+      "candleCount": 2515,
+      "volatility": 0.01988,
+      "fileSize": 104916
+    },
+    "CARR": {
+      "sector": "Industrial",
+      "avgVolume": 5230238,
+      "candleCount": 1435,
+      "volatility": 0.023616,
+      "fileSize": 55233
+    },
+    "PCAR": {
+      "sector": "Industrial",
+      "avgVolume": 2910545,
+      "candleCount": 2515,
+      "volatility": 0.016619,
+      "fileSize": 98266
+    },
+    "IR": {
+      "sector": "Industrial",
+      "avgVolume": 2281076,
+      "candleCount": 2152,
+      "volatility": 0.021549,
+      "fileSize": 82684
+    },
+    "ROK": {
+      "sector": "Industrial",
+      "avgVolume": 868847,
+      "candleCount": 2515,
+      "volatility": 0.019523,
+      "fileSize": 104890
+    },
+    "DOV": {
+      "sector": "Industrial",
+      "avgVolume": 1142535,
+      "candleCount": 2515,
+      "volatility": 0.01689,
+      "fileSize": 101437
+    },
+    "CHRW": {
+      "sector": "Industrial",
+      "avgVolume": 1394270,
+      "candleCount": 2515,
+      "volatility": 0.017453,
+      "fileSize": 97991
+    },
+    "DIS": {
+      "sector": "Communication",
+      "avgVolume": 10477507,
+      "candleCount": 2515,
+      "volatility": 0.017985,
+      "fileSize": 104858
+    },
+    "CMCSA": {
+      "sector": "Communication",
+      "avgVolume": 21062623,
+      "candleCount": 2515,
+      "volatility": 0.016209,
+      "fileSize": 99376
+    },
+    "VZ": {
+      "sector": "Communication",
+      "avgVolume": 17955386,
+      "candleCount": 2515,
+      "volatility": 0.012692,
+      "fileSize": 99136
+    },
+    "T": {
+      "sector": "Communication",
+      "avgVolume": 42744311,
+      "candleCount": 2515,
+      "volatility": 0.014823,
+      "fileSize": 99639
+    },
+    "TMUS": {
+      "sector": "Communication",
+      "avgVolume": 4468241,
+      "candleCount": 2515,
+      "volatility": 0.016553,
+      "fileSize": 102375
+    },
+    "CHTR": {
+      "sector": "Communication",
+      "avgVolume": 1463357,
+      "candleCount": 2515,
+      "volatility": 0.020584,
+      "fileSize": 105908
+    },
+    "FOXA": {
+      "sector": "Communication",
+      "avgVolume": 3825523,
+      "candleCount": 1693,
+      "volatility": 0.020338,
+      "fileSize": 65301
+    },
+    "OMC": {
+      "sector": "Communication",
+      "avgVolume": 2049493,
+      "candleCount": 2515,
+      "volatility": 0.017495,
+      "fileSize": 96957
+    },
+    "IPG": {
+      "sector": "Communication",
+      "avgVolume": 4442670,
+      "candleCount": 2512,
+      "volatility": 0.019859,
+      "fileSize": 96899
+    },
+    "NWSA": {
+      "sector": "Communication",
+      "avgVolume": 2812977,
+      "candleCount": 2515,
+      "volatility": 0.018747,
+      "fileSize": 96882
+    },
+    "MTCH": {
+      "sector": "Communication",
+      "avgVolume": 3038812,
+      "candleCount": 2515,
+      "volatility": 0.029498,
+      "fileSize": 98161
+    },
+    "NEE": {
+      "sector": "Utilities",
+      "avgVolume": 8942898,
+      "candleCount": 2515,
+      "volatility": 0.015884,
+      "fileSize": 97595
+    },
+    "DUK": {
+      "sector": "Utilities",
+      "avgVolume": 3218401,
+      "candleCount": 2515,
+      "volatility": 0.01291,
+      "fileSize": 99726
+    },
+    "SO": {
+      "sector": "Utilities",
+      "avgVolume": 4851823,
+      "candleCount": 2515,
+      "volatility": 0.013788,
+      "fileSize": 96854
+    },
+    "D": {
+      "sector": "Utilities",
+      "avgVolume": 3909179,
+      "candleCount": 2515,
+      "volatility": 0.014812,
+      "fileSize": 96868
+    },
+    "AEP": {
+      "sector": "Utilities",
+      "avgVolume": 2907785,
+      "candleCount": 2515,
+      "volatility": 0.013222,
+      "fileSize": 98153
+    },
+    "EXC": {
+      "sector": "Utilities",
+      "avgVolume": 7660837,
+      "candleCount": 2515,
+      "volatility": 0.015157,
+      "fileSize": 97467
+    },
+    "SRE": {
+      "sector": "Utilities",
+      "avgVolume": 3163367,
+      "candleCount": 2515,
+      "volatility": 0.015696,
+      "fileSize": 97015
+    },
+    "PEG": {
+      "sector": "Utilities",
+      "avgVolume": 2705696,
+      "candleCount": 2515,
+      "volatility": 0.013833,
+      "fileSize": 96923
+    },
+    "XEL": {
+      "sector": "Utilities",
+      "avgVolume": 3370783,
+      "candleCount": 2515,
+      "volatility": 0.013587,
+      "fileSize": 96996
+    },
+    "ED": {
+      "sector": "Utilities",
+      "avgVolume": 2015960,
+      "candleCount": 2515,
+      "volatility": 0.013323,
+      "fileSize": 97696
+    },
+    "AMT": {
+      "sector": "RealEstate",
+      "avgVolume": 2110096,
+      "candleCount": 2515,
+      "volatility": 0.016339,
+      "fileSize": 106434
+    },
+    "PLD": {
+      "sector": "RealEstate",
+      "avgVolume": 3146610,
+      "candleCount": 2515,
+      "volatility": 0.017058,
+      "fileSize": 102003
+    },
+    "CCI": {
+      "sector": "RealEstate",
+      "avgVolume": 2378045,
+      "candleCount": 2515,
+      "volatility": 0.015992,
+      "fileSize": 104119
+    },
+    "EQIX": {
+      "sector": "RealEstate",
+      "avgVolume": 525680,
+      "candleCount": 2515,
+      "volatility": 0.017147,
+      "fileSize": 104255
+    },
+    "PSA": {
+      "sector": "RealEstate",
+      "avgVolume": 854058,
+      "candleCount": 2515,
+      "volatility": 0.014745,
+      "fileSize": 104936
+    },
+    "SPG": {
+      "sector": "RealEstate",
+      "avgVolume": 2156447,
+      "candleCount": 2515,
+      "volatility": 0.023421,
+      "fileSize": 105426
+    },
+    "O": {
+      "sector": "RealEstate",
+      "avgVolume": 3434330,
+      "candleCount": 2515,
+      "volatility": 0.016278,
+      "fileSize": 96954
+    },
+    "WELL": {
+      "sector": "RealEstate",
+      "avgVolume": 2476406,
+      "candleCount": 2515,
+      "volatility": 0.020155,
+      "fileSize": 98375
+    },
+    "AVB": {
+      "sector": "RealEstate",
+      "avgVolume": 765014,
+      "candleCount": 2515,
+      "volatility": 0.015519,
+      "fileSize": 104855
+    },
+    "EQR": {
+      "sector": "RealEstate",
+      "avgVolume": 1962891,
+      "candleCount": 2515,
+      "volatility": 0.015881,
+      "fileSize": 96804
+    },
+    "LIN": {
+      "sector": "Materials",
+      "avgVolume": 1827760,
+      "candleCount": 2515,
+      "volatility": 0.01444,
+      "fileSize": 106442
+    },
+    "APD": {
+      "sector": "Materials",
+      "avgVolume": 1222483,
+      "candleCount": 2515,
+      "volatility": 0.016141,
+      "fileSize": 105727
+    },
+    "SHW": {
+      "sector": "Materials",
+      "avgVolume": 1764495,
+      "candleCount": 2515,
+      "volatility": 0.01664,
+      "fileSize": 105594
+    },
+    "ECL": {
+      "sector": "Materials",
+      "avgVolume": 1217921,
+      "candleCount": 2515,
+      "volatility": 0.015861,
+      "fileSize": 105648
+    },
+    "FCX": {
+      "sector": "Materials",
+      "avgVolume": 20917017,
+      "candleCount": 2515,
+      "volatility": 0.033277,
+      "fileSize": 98316
+    },
+    "NEM": {
+      "sector": "Materials",
+      "avgVolume": 8241628,
+      "candleCount": 2515,
+      "volatility": 0.022543,
+      "fileSize": 97477
+    },
+    "DOW": {
+      "sector": "Materials",
+      "avgVolume": 5954996,
+      "candleCount": 1687,
+      "volatility": 0.023963,
+      "fileSize": 65049
+    },
+    "DD": {
+      "sector": "Materials",
+      "avgVolume": 10699865,
+      "candleCount": 2515,
+      "volatility": 0.019821,
+      "fileSize": 98081
+    },
+    "PPG": {
+      "sector": "Materials",
+      "avgVolume": 1545362,
+      "candleCount": 2515,
+      "volatility": 0.016974,
+      "fileSize": 105468
+    },
+    "NUE": {
+      "sector": "Materials",
+      "avgVolume": 2402026,
+      "candleCount": 2515,
+      "volatility": 0.022653,
+      "fileSize": 101006
+    },
+    "VMC": {
+      "sector": "Materials",
+      "avgVolume": 1019547,
+      "candleCount": 2515,
+      "volatility": 0.019047,
+      "fileSize": 104832
+    },
+    "MLM": {
+      "sector": "Materials",
+      "avgVolume": 556549,
+      "candleCount": 2515,
+      "volatility": 0.019501,
+      "fileSize": 104447
+    },
+    "ALB": {
+      "sector": "Materials",
+      "avgVolume": 1832142,
+      "candleCount": 2515,
+      "volatility": 0.029622,
+      "fileSize": 100886
+    },
+    "CE": {
+      "sector": "Materials",
+      "avgVolume": 1133516,
+      "candleCount": 2515,
+      "volatility": 0.02362,
+      "fileSize": 101553
+    },
+    "CF": {
+      "sector": "Materials",
+      "avgVolume": 3056295,
+      "candleCount": 2515,
+      "volatility": 0.025473,
+      "fileSize": 97241
+    },
+    "MU": {
+      "sector": "Semiconductors",
+      "avgVolume": 24984576,
+      "candleCount": 2515,
+      "volatility": 0.030247,
+      "fileSize": 100247
+    },
+    "ADI": {
+      "sector": "Semiconductors",
+      "avgVolume": 3109036,
+      "candleCount": 2515,
+      "volatility": 0.020293,
+      "fileSize": 103681
+    },
+    "LRCX": {
+      "sector": "Semiconductors",
+      "avgVolume": 18444846,
+      "candleCount": 2515,
+      "volatility": 0.027186,
+      "fileSize": 98184
+    },
+    "KLAC": {
+      "sector": "Semiconductors",
+      "avgVolume": 1316419,
+      "candleCount": 2515,
+      "volatility": 0.025098,
+      "fileSize": 104045
+    },
+    "AMAT": {
+      "sector": "Semiconductors",
+      "avgVolume": 9016565,
+      "candleCount": 2515,
+      "volatility": 0.026353,
+      "fileSize": 102004
+    },
+    "MCHP": {
+      "sector": "Semiconductors",
+      "avgVolume": 5585312,
+      "candleCount": 2515,
+      "volatility": 0.025669,
+      "fileSize": 97101
+    },
+    "SNPS": {
+      "sector": "Semiconductors",
+      "avgVolume": 1069359,
+      "candleCount": 2515,
+      "volatility": 0.021422,
+      "fileSize": 102055
+    },
+    "CDNS": {
+      "sector": "Semiconductors",
+      "avgVolume": 1939686,
+      "candleCount": 2515,
+      "volatility": 0.020771,
+      "fileSize": 101977
+    },
+    "MRVL": {
+      "sector": "Semiconductors",
+      "avgVolume": 10254409,
+      "candleCount": 2515,
+      "volatility": 0.030992,
+      "fileSize": 97638
+    },
+    "NOW": {
+      "sector": "Technology",
+      "avgVolume": 1673967,
+      "candleCount": 2515,
+      "volatility": 0.025005,
+      "fileSize": 104660
+    },
+    "INTU": {
+      "sector": "Technology",
+      "avgVolume": 1511513,
+      "candleCount": 2515,
+      "volatility": 0.019983,
+      "fileSize": 106044
+    },
+    "PANW": {
+      "sector": "Technology",
+      "avgVolume": 8483257,
+      "candleCount": 2515,
+      "volatility": 0.024465,
+      "fileSize": 99969
+    },
+    "SNOW": {
+      "sector": "Software",
+      "avgVolume": 5466017,
+      "candleCount": 1310,
+      "volatility": 0.038313,
+      "fileSize": 55252
+    },
+    "DDOG": {
+      "sector": "Software",
+      "avgVolume": 4291266,
+      "candleCount": 1560,
+      "volatility": 0.037003,
+      "fileSize": 63236
+    },
+    "CRWD": {
+      "sector": "Software",
+      "avgVolume": 4247176,
+      "candleCount": 1629,
+      "volatility": 0.035462,
+      "fileSize": 67663
+    },
+    "ZS": {
+      "sector": "Software",
+      "avgVolume": 2249648,
+      "candleCount": 1940,
+      "volatility": 0.036015,
+      "fileSize": 79516
+    },
+    "NET": {
+      "sector": "Software",
+      "avgVolume": 4100302,
+      "candleCount": 1564,
+      "volatility": 0.04246,
+      "fileSize": 61671
+    },
+    "TEAM": {
+      "sector": "Software",
+      "avgVolume": 1614916,
+      "candleCount": 2510,
+      "volatility": 0.032312,
+      "fileSize": 102370
+    },
+    "WDAY": {
+      "sector": "Software",
+      "avgVolume": 2080387,
+      "candleCount": 2515,
+      "volatility": 0.024382,
+      "fileSize": 104803
+    },
+    "FTNT": {
+      "sector": "Software",
+      "avgVolume": 7377303,
+      "candleCount": 2515,
+      "volatility": 0.025417,
+      "fileSize": 95318
+    },
+    "MSTR": {
+      "sector": "Crypto",
+      "avgVolume": 6114827,
+      "candleCount": 2515,
+      "volatility": 0.045388,
+      "fileSize": 97646
+    },
+    "PLTR": {
+      "sector": "Other",
+      "avgVolume": 59801000,
+      "candleCount": 1300,
+      "volatility": 0.044834,
+      "fileSize": 51055
+    },
+    "TGT": {
+      "sector": "Consumer",
+      "avgVolume": 5277983,
+      "candleCount": 2515,
+      "volatility": 0.020832,
+      "fileSize": 102575
+    },
+    "BBY": {
+      "sector": "Consumer",
+      "avgVolume": 3402408,
+      "candleCount": 2515,
+      "volatility": 0.02404,
+      "fileSize": 98321
+    },
+    "DG": {
+      "sector": "Consumer",
+      "avgVolume": 2629966,
+      "candleCount": 2515,
+      "volatility": 0.019392,
+      "fileSize": 103323
+    },
+    "DLTR": {
+      "sector": "Consumer",
+      "avgVolume": 2841657,
+      "candleCount": 2515,
+      "volatility": 0.022741,
+      "fileSize": 101446
+    },
+    "WBD": {
+      "sector": "Media",
+      "avgVolume": 14645416,
+      "candleCount": 2515,
+      "volatility": 0.029979,
+      "fileSize": 96886
+    },
+    "LYV": {
+      "sector": "Media",
+      "avgVolume": 1985663,
+      "candleCount": 2515,
+      "volatility": 0.024006,
+      "fileSize": 98212
+    },
+    "SPOT": {
+      "sector": "Media",
+      "avgVolume": 1876945,
+      "candleCount": 1929,
+      "volatility": 0.029517,
+      "fileSize": 80756
+    },
+    "RBLX": {
+      "sector": "Media",
+      "avgVolume": 12676296,
+      "candleCount": 1190,
+      "volatility": 0.044349,
+      "fileSize": 46782
+    },
+    "EA": {
+      "sector": "Media",
+      "avgVolume": 3032303,
+      "candleCount": 2515,
+      "volatility": 0.018224,
+      "fileSize": 104300
+    },
+    "TTWO": {
+      "sector": "Media",
+      "avgVolume": 1828933,
+      "candleCount": 2515,
+      "volatility": 0.021327,
+      "fileSize": 104152
+    }
+  },
+  "sectors": {
+    "Technology": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "META",
+      "INTC",
+      "CSCO",
+      "ORCL",
+      "CRM",
+      "AVGO",
+      "QCOM",
+      "TXN",
+      "ADBE",
+      "NOW",
+      "INTU",
+      "PANW"
+    ],
+    "Semiconductors": [
+      "NVDA",
+      "AMD",
+      "MU",
+      "ADI",
+      "LRCX",
+      "KLAC",
+      "AMAT",
+      "MCHP",
+      "SNPS",
+      "CDNS",
+      "MRVL"
+    ],
+    "Consumer": [
+      "AMZN",
+      "ABNB",
+      "HD",
+      "MCD",
+      "NKE",
+      "SBUX",
+      "LOW",
+      "TJX",
+      "BKNG",
+      "CMG",
+      "MAR",
+      "YUM",
+      "ORLY",
+      "AZO",
+      "ROST",
+      "DPZ",
+      "ULTA",
+      "LVS",
+      "MGM",
+      "WYNN",
+      "ETSY",
+      "W",
+      "CHWY",
+      "CPRI",
+      "WMT",
+      "COST",
+      "TGT",
+      "BBY",
+      "DG",
+      "DLTR"
+    ],
+    "Automotive": [
+      "TSLA",
+      "GM",
+      "F"
+    ],
+    "Media": [
+      "NFLX",
+      "WBD",
+      "LYV",
+      "SPOT",
+      "RBLX",
+      "EA",
+      "TTWO"
+    ],
+    "Other": [
+      "UBER",
+      "DHI",
+      "LEN",
+      "EBAY",
+      "PLTR"
+    ],
+    "Finance": [
+      "PYPL",
+      "JPM",
+      "BAC",
+      "WFC",
+      "GS",
+      "MS",
+      "C",
+      "BLK",
+      "SCHW",
+      "AXP",
+      "USB",
+      "PNC",
+      "TFC",
+      "COF",
+      "BK",
+      "STT",
+      "KEY",
+      "CFG",
+      "HBAN",
+      "RF",
+      "MTB",
+      "FITB",
+      "CMA",
+      "ZION",
+      "NTRS",
+      "V",
+      "MA",
+      "COIN",
+      "SOFI"
+    ],
+    "Healthcare": [
+      "UNH",
+      "JNJ",
+      "LLY",
+      "ABBV",
+      "MRK",
+      "TMO",
+      "ABT",
+      "DHR",
+      "PFE",
+      "AMGN",
+      "BMY",
+      "CVS",
+      "MDT",
+      "GILD",
+      "CI",
+      "ISRG",
+      "VRTX",
+      "REGN",
+      "ZTS",
+      "SYK",
+      "BSX",
+      "HCA",
+      "EW",
+      "ILMN",
+      "BIIB"
+    ],
+    "Energy": [
+      "XOM",
+      "CVX",
+      "COP",
+      "SLB",
+      "EOG",
+      "MPC",
+      "PSX",
+      "VLO",
+      "OXY",
+      "HAL",
+      "KMI",
+      "WMB",
+      "DVN",
+      "FANG",
+      "BKR",
+      "APA",
+      "OKE",
+      "TRGP"
+    ],
+    "Staples": [
+      "PG",
+      "KO",
+      "PEP",
+      "PM",
+      "MO",
+      "CL",
+      "MDLZ",
+      "GIS",
+      "KHC",
+      "HSY",
+      "K",
+      "CPB",
+      "CAG"
+    ],
+    "Industrial": [
+      "BA",
+      "CAT",
+      "GE",
+      "HON",
+      "UPS",
+      "RTX",
+      "LMT",
+      "DE",
+      "MMM",
+      "UNP",
+      "GD",
+      "NOC",
+      "CSX",
+      "NSC",
+      "FDX",
+      "EMR",
+      "ETN",
+      "ITW",
+      "PH",
+      "CARR",
+      "PCAR",
+      "IR",
+      "ROK",
+      "DOV",
+      "CHRW"
+    ],
+    "Communication": [
+      "DIS",
+      "CMCSA",
+      "VZ",
+      "T",
+      "TMUS",
+      "CHTR",
+      "FOXA",
+      "OMC",
+      "IPG",
+      "NWSA",
+      "MTCH"
+    ],
+    "Utilities": [
+      "NEE",
+      "DUK",
+      "SO",
+      "D",
+      "AEP",
+      "EXC",
+      "SRE",
+      "PEG",
+      "XEL",
+      "ED"
+    ],
+    "RealEstate": [
+      "AMT",
+      "PLD",
+      "CCI",
+      "EQIX",
+      "PSA",
+      "SPG",
+      "O",
+      "WELL",
+      "AVB",
+      "EQR"
+    ],
+    "Materials": [
+      "LIN",
+      "APD",
+      "SHW",
+      "ECL",
+      "FCX",
+      "NEM",
+      "DOW",
+      "DD",
+      "PPG",
+      "NUE",
+      "VMC",
+      "MLM",
+      "ALB",
+      "CE",
+      "CF"
+    ],
+    "Software": [
+      "SNOW",
+      "DDOG",
+      "CRWD",
+      "ZS",
+      "NET",
+      "TEAM",
+      "WDAY",
+      "FTNT"
+    ],
+    "Crypto": [
+      "MSTR"
+    ]
+  }
+}

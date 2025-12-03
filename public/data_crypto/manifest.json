@@ -1,0 +1,460 @@
+{
+  "version": "1.0.0",
+  "marketType": "CRYPTO",
+  "totalStocks": 49,
+  "stocks": {
+    "BTC-USD": {
+      "name": "Bitcoin",
+      "sector": "Layer1",
+      "avgVolume": 24046839651,
+      "candleCount": 3654,
+      "volatility": 0.035226,
+      "fileSize": 269653
+    },
+    "ETH-USD": {
+      "name": "Ethereum",
+      "sector": "Layer1",
+      "avgVolume": 14858138686,
+      "candleCount": 2946,
+      "volatility": 0.045125,
+      "fileSize": 213643
+    },
+    "BNB-USD": {
+      "name": "BinanceCoin",
+      "sector": "Layer1",
+      "avgVolume": 1203789296,
+      "candleCount": 2946,
+      "volatility": 0.051115,
+      "fileSize": 197168
+    },
+    "XRP-USD": {
+      "name": "Ripple",
+      "sector": "Payment",
+      "avgVolume": 2871981284,
+      "candleCount": 2946,
+      "volatility": 0.060101,
+      "fileSize": 175438
+    },
+    "SOL-USD": {
+      "name": "Solana",
+      "sector": "Layer1",
+      "avgVolume": 2250639385,
+      "candleCount": 2063,
+      "volatility": 0.064711,
+      "fileSize": 136010
+    },
+    "ADA-USD": {
+      "name": "Cardano",
+      "sector": "Layer1",
+      "avgVolume": 1000010276,
+      "candleCount": 2946,
+      "volatility": 0.065931,
+      "fileSize": 168102
+    },
+    "DOGE-USD": {
+      "name": "Dogecoin",
+      "sector": "Meme",
+      "avgVolume": 1271582604,
+      "candleCount": 2946,
+      "volatility": 0.093219,
+      "fileSize": 158082
+    },
+    "TRX-USD": {
+      "name": "TRON",
+      "sector": "Layer1",
+      "avgVolume": 825224830,
+      "candleCount": 2946,
+      "volatility": 0.066106,
+      "fileSize": 157993
+    },
+    "TON-USD": {
+      "name": "Toncoin",
+      "sector": "Layer1",
+      "avgVolume": 13399114,
+      "candleCount": 1922,
+      "volatility": 2.459187,
+      "fileSize": 109525
+    },
+    "LINK-USD": {
+      "name": "Chainlink",
+      "sector": "DeFi",
+      "avgVolume": 667486844,
+      "candleCount": 2946,
+      "volatility": 0.063356,
+      "fileSize": 181752
+    },
+    "AVAX-USD": {
+      "name": "Avalanche",
+      "sector": "Layer1",
+      "avgVolume": 526469414,
+      "candleCount": 1900,
+      "volatility": 0.062698,
+      "fileSize": 122115
+    },
+    "DOT-USD": {
+      "name": "Polkadot",
+      "sector": "Layer1",
+      "avgVolume": 768890906,
+      "candleCount": 1931,
+      "volatility": 0.054595,
+      "fileSize": 119172
+    },
+    "MATIC-USD": {
+      "name": "Polygon",
+      "sector": "Layer2",
+      "avgVolume": 451077999,
+      "candleCount": 2158,
+      "volatility": 0.073548,
+      "fileSize": 122999
+    },
+    "ATOM-USD": {
+      "name": "Cosmos",
+      "sector": "Layer1",
+      "avgVolume": 305537106,
+      "candleCount": 2456,
+      "volatility": 0.05867,
+      "fileSize": 151581
+    },
+    "LTC-USD": {
+      "name": "Litecoin",
+      "sector": "Layer1",
+      "avgVolume": 1403692110,
+      "candleCount": 3654,
+      "volatility": 0.051864,
+      "fileSize": 237819
+    },
+    "BCH-USD": {
+      "name": "BitcoinCash",
+      "sector": "Layer1",
+      "avgVolume": 1512562831,
+      "candleCount": 2946,
+      "volatility": 0.058769,
+      "fileSize": 203659
+    },
+    "NEAR-USD": {
+      "name": "NEAR",
+      "sector": "Layer1",
+      "avgVolume": 284759807,
+      "candleCount": 1876,
+      "volatility": 0.065432,
+      "fileSize": 113471
+    },
+    "UNI-USD": {
+      "name": "Uniswap",
+      "sector": "DeFi",
+      "avgVolume": 155104,
+      "candleCount": 2006,
+      "volatility": 351.426943,
+      "fileSize": 91012
+    },
+    "ICP-USD": {
+      "name": "InternetComputer",
+      "sector": "Layer1",
+      "avgVolume": 160289793,
+      "candleCount": 1668,
+      "volatility": 0.05919,
+      "fileSize": 102509
+    },
+    "APT-USD": {
+      "name": "Aptos",
+      "sector": "Layer1",
+      "avgVolume": 67169,
+      "candleCount": 1311,
+      "volatility": 0.123557,
+      "fileSize": 61778
+    },
+    "FIL-USD": {
+      "name": "Filecoin",
+      "sector": "Layer1",
+      "avgVolume": 273959977,
+      "candleCount": 2912,
+      "volatility": 0.086806,
+      "fileSize": 177279
+    },
+    "ARB-USD": {
+      "name": "Arbitrum",
+      "sector": "Layer2",
+      "avgVolume": 45973,
+      "candleCount": 2928,
+      "volatility": 55.056378,
+      "fileSize": 132784
+    },
+    "OP-USD": {
+      "name": "Optimism",
+      "sector": "Layer2",
+      "avgVolume": 181266956,
+      "candleCount": 1360,
+      "volatility": 54.237981,
+      "fileSize": 78443
+    },
+    "INJ-USD": {
+      "name": "Injective",
+      "sector": "DeFi",
+      "avgVolume": 84072599,
+      "candleCount": 1869,
+      "volatility": 0.068723,
+      "fileSize": 115134
+    },
+    "SUI-USD": {
+      "name": "Sui",
+      "sector": "Layer1",
+      "avgVolume": 4135,
+      "candleCount": 810,
+      "volatility": 0.442933,
+      "fileSize": 37325
+    },
+    "AAVE-USD": {
+      "name": "Aave",
+      "sector": "DeFi",
+      "avgVolume": 287314686,
+      "candleCount": 1888,
+      "volatility": 2.34568,
+      "fileSize": 125844
+    },
+    "MKR-USD": {
+      "name": "Maker",
+      "sector": "DeFi",
+      "avgVolume": 80620332,
+      "candleCount": 2935,
+      "volatility": 0.058202,
+      "fileSize": 203356
+    },
+    "LDO-USD": {
+      "name": "LidoDAO",
+      "sector": "DeFi",
+      "avgVolume": 89134231,
+      "candleCount": 1793,
+      "volatility": 0.085817,
+      "fileSize": 106348
+    },
+    "CRV-USD": {
+      "name": "Curve",
+      "sector": "DeFi",
+      "avgVolume": 171312377,
+      "candleCount": 1937,
+      "volatility": 0.073839,
+      "fileSize": 114456
+    },
+    "RUNE-USD": {
+      "name": "THORChain",
+      "sector": "DeFi",
+      "avgVolume": 115905454,
+      "candleCount": 2325,
+      "volatility": 0.076088,
+      "fileSize": 135713
+    },
+    "SNX-USD": {
+      "name": "Synthetix",
+      "sector": "DeFi",
+      "avgVolume": 53596000,
+      "candleCount": 2821,
+      "volatility": 0.075449,
+      "fileSize": 163875
+    },
+    "COMP-USD": {
+      "name": "Compound",
+      "sector": "DeFi",
+      "avgVolume": 2661,
+      "candleCount": 895,
+      "volatility": 4.143996,
+      "fileSize": 29805
+    },
+    "SUSHI-USD": {
+      "name": "SushiSwap",
+      "sector": "DeFi",
+      "avgVolume": 155707132,
+      "candleCount": 1923,
+      "volatility": 0.086927,
+      "fileSize": 115052
+    },
+    "1INCH-USD": {
+      "name": "1inch",
+      "sector": "DeFi",
+      "avgVolume": 85427884,
+      "candleCount": 1804,
+      "volatility": 0.058369,
+      "fileSize": 104210
+    },
+    "GRT-USD": {
+      "name": "TheGraph",
+      "sector": "DeFi",
+      "avgVolume": 3934585,
+      "candleCount": 652,
+      "volatility": 0.6061,
+      "fileSize": 35883
+    },
+    "SHIB-USD": {
+      "name": "ShibaInu",
+      "sector": "Meme",
+      "avgVolume": 662040785,
+      "candleCount": 1950,
+      "volatility": 0.140396,
+      "fileSize": 84925
+    },
+    "WIF-USD": {
+      "name": "Dogwifhat",
+      "sector": "Meme",
+      "avgVolume": 400774214,
+      "candleCount": 715,
+      "volatility": 0.102835,
+      "fileSize": 42527
+    },
+    "BONK-USD": {
+      "name": "Bonk",
+      "sector": "Meme",
+      "avgVolume": 234563689,
+      "candleCount": 1069,
+      "volatility": 0.133425,
+      "fileSize": 46885
+    },
+    "FLOKI-USD": {
+      "name": "FlokiInu",
+      "sector": "Meme",
+      "avgVolume": 117840723,
+      "candleCount": 1605,
+      "volatility": 0.108988,
+      "fileSize": 76165
+    },
+    "ELON-USD": {
+      "name": "DogelonMars",
+      "sector": "Meme",
+      "avgVolume": 13272518,
+      "candleCount": 1685,
+      "volatility": 0.267492,
+      "fileSize": 54467
+    },
+    "BABYDOGE-USD": {
+      "name": "BabyDoge",
+      "sector": "Meme",
+      "avgVolume": 21671878,
+      "candleCount": 1635,
+      "volatility": 0,
+      "fileSize": 51425
+    },
+    "SAMO-USD": {
+      "name": "Samoyedcoin",
+      "sector": "Meme",
+      "avgVolume": 2841542,
+      "candleCount": 1666,
+      "volatility": 0.138209,
+      "fileSize": 83288
+    },
+    "LADYS-USD": {
+      "name": "Milady",
+      "sector": "Meme",
+      "avgVolume": 8386332,
+      "candleCount": 937,
+      "volatility": 0,
+      "fileSize": 29239
+    },
+    "TURBO-USD": {
+      "name": "Turbo",
+      "sector": "Meme",
+      "avgVolume": 62195147,
+      "candleCount": 944,
+      "volatility": 0.155021,
+      "fileSize": 48333
+    },
+    "VET-USD": {
+      "name": "VeChain",
+      "sector": "Layer1",
+      "avgVolume": 203321179,
+      "candleCount": 2679,
+      "volatility": 0.058312,
+      "fileSize": 139395
+    },
+    "THETA-USD": {
+      "name": "Theta",
+      "sector": "Layer1",
+      "avgVolume": 81849062,
+      "candleCount": 2877,
+      "volatility": 0.066908,
+      "fileSize": 163925
+    },
+    "FTM-USD": {
+      "name": "Fantom",
+      "sector": "Layer1",
+      "avgVolume": 191872705,
+      "candleCount": 2268,
+      "volatility": 0.081746,
+      "fileSize": 125525
+    },
+    "ALGO-USD": {
+      "name": "Algorand",
+      "sector": "Layer1",
+      "avgVolume": 162855032,
+      "candleCount": 2357,
+      "volatility": 0.059708,
+      "fileSize": 132954
+    },
+    "XTZ-USD": {
+      "name": "Tezos",
+      "sector": "Layer1",
+      "avgVolume": 100573371,
+      "candleCount": 2946,
+      "volatility": 0.061609,
+      "fileSize": 173811
+    }
+  },
+  "sectors": {
+    "Layer1": [
+      "BTC-USD",
+      "ETH-USD",
+      "BNB-USD",
+      "SOL-USD",
+      "ADA-USD",
+      "TRX-USD",
+      "TON-USD",
+      "AVAX-USD",
+      "DOT-USD",
+      "ATOM-USD",
+      "LTC-USD",
+      "BCH-USD",
+      "NEAR-USD",
+      "ICP-USD",
+      "APT-USD",
+      "FIL-USD",
+      "SUI-USD",
+      "VET-USD",
+      "THETA-USD",
+      "FTM-USD",
+      "ALGO-USD",
+      "XTZ-USD"
+    ],
+    "Payment": [
+      "XRP-USD"
+    ],
+    "Meme": [
+      "DOGE-USD",
+      "SHIB-USD",
+      "WIF-USD",
+      "BONK-USD",
+      "FLOKI-USD",
+      "ELON-USD",
+      "BABYDOGE-USD",
+      "SAMO-USD",
+      "LADYS-USD",
+      "TURBO-USD"
+    ],
+    "DeFi": [
+      "LINK-USD",
+      "UNI-USD",
+      "INJ-USD",
+      "AAVE-USD",
+      "MKR-USD",
+      "LDO-USD",
+      "CRV-USD",
+      "RUNE-USD",
+      "SNX-USD",
+      "COMP-USD",
+      "SUSHI-USD",
+      "1INCH-USD",
+      "GRT-USD"
+    ],
+    "Layer2": [
+      "MATIC-USD",
+      "ARB-USD",
+      "OP-USD"
+    ]
+  }
+}
